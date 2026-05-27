@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MENY</title>
+</head>
+<body>
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <title>Code & Kitchen</title>
+</head>
+
+<body>
+
+  <style>
+body {
+     background-image: url("bakgrunn.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: white;
+}
+
+  </style>
+
+<h1>Code & Kitchen</h1>
+
+<h2>Forretter</h2>
+<ul>
+  <li>Hvitløksbrød med aioli – 69 kr</li>  
+  <li>Liten salat – 79 kr</li>
+</ul>
+
+<h2>Hovedretter</h2>
+<ul>
+  <li>Hamburger med ost og bacon – 189 kr</li> <button onclick="bestill('Hamburger')">Bestill</button>
+  <li>Kyllingburger – 179 kr</li> <button onclick="bestill('Kyllingburger')">Bestill</button>
+  <li>Vegetarburger – 169 kr</li> <button onclick="bestill('Vegetarburger')">Bestill</button>
+  <li>Pizza Margherita – 169 kr</li> <button onclick="bestill('Pizza Margherita')">Bestill</button>
+  <li>Pizza Pepperoni – 189 kr</li> <button onclick="bestill('Pizza Pepperoni')">Bestill</button>
+</ul>
+
+<h2>Småretter</h2>
+<ul>
+  <li>Pommes frites – 49 kr</li> <button onclick="bestill('Pommes frites')">Bestill</button>
+  <li>Søtpotetfries – 59 kr</li> <button onclick="bestill('Søtpotetfries')">Bestill</button>
+  <li>Løkringer – 59 kr</li> <button onclick="bestill('Løkringer')">Bestill</button>
+</ul>
+
+<h2>Dessert</h2>
+<ul>
+  <li>Sjokoladekake – 79 kr</li> <button onclick="bestill('Sjokoladekake')">Bestill</button>
+  <li>Is med sjokoladesaus – 69 kr</li> <button onclick="bestill('Is med sjokoladesaus')">Bestill</button>
+</ul>
+
+<h2>Drikke</h2>
+<ul>
+  <li>Mineralvann – 45 kr</li> <button onclick="bestill('Mineralvann')">Bestill</button>
+  <li>Eplejuice – 49 kr</li> <button onclick="bestill('Eplejuice')">Bestill</button>
+  <li>Kaffe – 39 kr</li> <button onclick="bestill('Kaffe')">Bestill</button>
+</ul>
+
+</body>
+</html>
+<div id="bestillinger">
+    <h3>Bestillinger:</h3>
+    <ul id="liste"></ul>
+</div>
+
+<script>
+    function bestill(matrett) {
+        let liste = document.getElementById("liste");
+
+        let nyBestilling = document.createElement("li");
+        nyBestilling.textContent = matrett + " er bestilt!";
+
+        liste.appendChild(nyBestilling);
+
+        alert(matrett + " ble lagt til i bestillingen!");
+    }
+</script>
+
+
+</body>
+</html>

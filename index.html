@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Code & Kitchen</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #7ea4fe;
+  color: rgb(40, 32, 32);
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: #5366b9;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+}
+
+.logo h2 {
+  color: white;
+  margin: 0;
+}
+
+nav button {
+  background: none;
+  border: none;
+  color: white;
+  margin-left: 10px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.page {
+  display: none;
+  padding: 40px;
+  max-width: 600px;
+  margin: auto;
+}
+
+.active {
+  display: block;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+button {
+  padding: 10px;
+  background: #38bdf8;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.card {
+  background: #3e66af;
+  padding: 20px;
+  border-radius: 10px;
+  color: white;
+}
+
+.hero-logo {
+  width: 200px;
+  display: block;
+  margin: 20px auto;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+
+  <div class="logo">
+    <!-- logo til resturangen -->
+    <img src="Code&kitchn.png" alt="Code & Kitchen Logo">
+    <h2>Code & Kitchen</h2>
+  </div>
+
+  <div>
+    <button onclick="visSide('home')">Hjem</button>
+    <button onclick="visSide('booking')">Booking</button>
+    <button onclick="visSide('login')">Logg inn </button> 
+  </div>
+
+<!-- login -->
+<div id="login" class="page">
+
+  <h1>Logg inn</h1>
+
+  <div class="card">
+
+    <form id="LoginForm">
+
+      <label>Brukernavn:</label>
+      <input type="text" id="username" placeholder="Skriv brukernavn">
+
+      <label>Passord:</label>
+      <input type="password" id="password" placeholder="Skriv passord">
+
+      <button type="submit">Logg inn</button>
+
+    </form>
+
+  </div>
+
+</div>
+  
+  <!-- booking av bord -->
+<div id="booking" class="page">
+
+  <h1>Bestill bord</h1>
+
+  <div class="card">
+
+    <label>Navn:</label>
+    <input type="text" placeholder="Skriv navnet ditt">
+
+    <label>Antall personer:</label>
+    <select>
+      <option>1 person</option>
+      <option>2 personer</option>
+      <option>3 personer</option>
+      <option>4 personer</option>
+    </select>
+
+    <label>Dato:</label>
+    <input type="date">
+
+    <label>Tid:</label>
+    <input type="time">
+<button onclick="alert('Bordet ditt er bestilt!')">
+  Book bord
+</button>
+
+  </div>
+
+</div>
+</nav>
+
+<!-- hjem -->
+<div id="hjem" class="page active">
+
+  <!-- stor logo -->
+  <img src="Code&kitchn.png" alt="Logo" class="hero-logo">
+
+  <h1>Velkommen til Code & Kitchen</h1>
+
+  <div class="card">
+    <p>
+      Vi Code & Kitchen er en restaurant som fokuserer på å gi deg god mat og en god opplevelse.
+      Hos Code & Kitchen tilbyr vi deg god mat til en god pris.
+    </p>
+<style>
+
+.meny-knapp{
+    display: inline-block;
+    background: #38bdf8;
+    color: white;
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+}
+
+.meny-knapp:hover{
+    background: #0ea5e9;
+}
+
+</style>
+
+<p>
+  <a href="meny.html" target="_blank" class="meny-knapp">
+    Vår meny
+  </a>
+</p>
+</div>
+
+<script>
+function visSide(sideId) {
+
+  let sider = document.querySelectorAll(".page");
+
+  sider.forEach(side => {
+    side.classList.remove("active");
+  });
+
+  document.getElementById(sideId).classList.add("active");
+}
+</script>
+
+</body>
+</html>
